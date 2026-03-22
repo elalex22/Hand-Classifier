@@ -1,0 +1,18 @@
+# Directorios de imágenes (Datasets)
+HANDS/
+probarlos/
+
+# Archivos de imagen sueltos
+*.jpg
+*.jpeg
+*.png
+
+# Python y Entorno
+__pycache__/
+.venv/
+.env/
+.ipynb_checkpoints/
+
+# Modelos exportados
+*.h5
+*.keras
